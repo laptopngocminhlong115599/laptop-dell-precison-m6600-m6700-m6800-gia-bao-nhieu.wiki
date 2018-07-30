@@ -1,4 +1,4 @@
-# 【Phải Xem】Laptop Dell Precison m6600 m6700 m6800 ở tphcm giá bao nhiêu 2018?
+# 【Phải Xem】<a href="http://laptopcu.com/product-category/laptop-dell/precision/">Laptop Dell Precison m6600 m6700 m6800 ở tphcm giá bao nhiêu 2018?</a>
 
 Dell Precision là một trong những “máy trạm di dộng” sẵn có và mạnh mẽ nhất hiện nay. Máy trạm di động khác với những chiếc máy tính xách tay doanh nghiệp thông thường. Cỗ máy có độ bền ấn tượng này ẩn chứa trong nó các là chi tiết có chất lượng cao mà bạn có thể tưởng tượng đến.
 
@@ -22,7 +22,7 @@ Dell Precison M6600 với mức năng lượng của máy khi tiêu thụ ít nh
 
 DELL Precision M6600 được trang bị khá đầy đủ bao gồm 2 cổng USB 2.0, đầu lọc thẻ, Blue-Ray, jeck audio, firewire, SmartCard, ExpressCard, Kensington, nguồn, Lan, HDMI, VGA, USB/eSATA, WLAN, ổ cứng, 2x
 
-TÌM HIỂU THÊM: Các dòng laptop cao cấp hot nhất hiện nay
+> ## TÌM HIỂU THÊM: <a href="http://laptopcu.com/product-category/laptop-dell/precision/">Các dòng laptop cao cấp hot nhất hiện nay</a> 
 
 ## <a href="http://laptopcu.com/san-pham/laptop-dell-precision-m6700/">Latop Dell Precision M6700 giá bao nhiêu tphcm?</a>
 
